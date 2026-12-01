@@ -266,9 +266,11 @@ Awarded the **2026 Global Recognition Award™** for research on AI-mediated dec
 
 https://globalrecognitionawards.org/winners/2026/shen-xu-recognized-with-a-2026-global-recognition-award/
 
-**Business Insider Coverage**
+**Business Insider (Markets Insider) — Press Release Coverage**
 
 https://markets.businessinsider.com/news/stocks/shen-xu-receives-a-2026-global-recognition-award-for-advancing-ai-mediated-decision-systems-and-economic-coordination-frameworks-1036283725
+
+Award announcement distributed as a press release; not independent editorial coverage or validation of the research frameworks.
 
 ---
 

@@ -327,3 +327,12 @@ By combining practical industry experience with conceptual research, I aim to de
 ---
 
 > *Researching how AI transforms visibility, decision-making, and economic coordination across AI-native environments.*
+
+## Technical community publications
+
+Authored technical community articles by Shen Xu. Community publication does not imply institutional endorsement or formal peer review.
+
+- **SAP Community:** [Decision Authority in SAP AI Agents: A Procurement Perspective](https://community.sap.com/t5/technology-blog-posts-by-members/decision-authority-in-sap-ai-agents-a-procurement-perspective/ba-p/14503526) — explores decision authority boundaries in enterprise procurement agents.
+- **AWS Builder Center:** [How AI Agents Evaluate Information Beyond Retrieval and RAG](https://builder.aws.com/content/3KU5U9dnB1123XlsH04tyxPiqnp/how-ai-agents-evaluate-information-beyond-retrieval-and-rag) — applies the six-stage ASO framework to agent evaluation beyond retrieval and RAG.
+- **Databricks Community:** [Beyond Chat History: Designing Portable Memory and Decision Boundaries for Enterprise AI Agents](https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/td-p/172381) — memory, portability and decision boundaries.
+- **DEV Community:** [Portable AI Agent Memory: What Should Move When Users Switch Agents?](https://dev.to/shen_xu/portable-ai-agent-memory-what-should-move-when-users-switch-agents-900) — implementation and design considerations.

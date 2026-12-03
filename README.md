@@ -186,7 +186,7 @@ This is a self-authored IBM community publication, not peer-reviewed validation 
 
 Eliva Press, 2026 · Paperback · ISBN 9789999353236.
 
-[Publisher](https://www.elivapress.com/en/book/book-7580878807) · [Readings (Australia) — bookseller listing](https://www.readings.com.au/product/9789999353236/from-search-to-agentic-commerce--shen-xu--2026--9789999353236)
+[Publisher](https://www.elivapress.com/en/book/book-7580878807) · [Readings (Australia) — bookseller listing](https://www.readings.com.au/product/9789999353236/from-search-to-agentic-commerce--shen-xu--2026--9789999353236) · [Orell Füssli (Switzerland) — bookseller listing](https://www.orellfuessli.ch/shop/home/artikeldetails/A1082392009) · [ThriftBooks (United States) — bookseller listing](https://www.thriftbooks.com/w/from-search-to-agentic-commerce-attribution-collapse-agentic-search-decision-authority-and-a2a-markets_shen-xu/60822373/) · [Fishpond (Australia) — bookseller listing](https://www.fishpond.com.au/Books/From-Search-to-Agentic-Commerce-Shen-Xu/9789999353236)
 
 ---
 

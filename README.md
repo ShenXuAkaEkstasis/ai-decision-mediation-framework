@@ -166,6 +166,10 @@ https://www.163.com/tech/article/6QTM0CPB000938EN.html
 
 # Publications
 
+## Editorial publications and contributed articles
+
+- **December 2026 | The European Business Review — Shen Xu.** [How AI Agents Could Shift Competition From Product Breadth to Demand Precision](https://www.europeanbusinessreview.com/how-ai-agents-could-shift-competition-from-product-breadth-to-demand-precision/). Editorially accepted, author-contributed business strategy article exploring how AI-mediated demand matching may shift competition from product breadth toward demand precision, with implications for product strategy, segmentation, positioning and business models. Publication confirmed by the commissioning editor on December 14, 2026 (London time); not a media interview or academic peer-reviewed paper.
+
 ## Technical community articles
 
 ### Decision Authority in AI Agents: Why Context Matters More Than Automation

@@ -343,6 +343,7 @@ Authored technical community articles by Shen Xu. Community publication does not
 
 ### Chinese-language community articles · November–December 2026
 
+- 2026-12-20 · Alibaba Cloud · [从 ChatGPT for Marketing 看营销行业的价值重构：判断力、匹配能力与专业溢价](https://developer.aliyun.com/article/1802219)
 - 2026-12-17 · Alibaba Cloud · [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762)
 - 2026-11-27 · Alibaba Cloud · [AI与社区，真的会成为未来的两个中心吗？](https://developer.aliyun.com/article/1790851)
 - 2026-11-27 · Tencent Cloud · [AI 专业中间层正在形成：一个尚未被充分认识的商业市场](https://cloud.tencent.com/developer/article/2796164)

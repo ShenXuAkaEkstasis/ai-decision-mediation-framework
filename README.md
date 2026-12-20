@@ -340,3 +340,11 @@ Authored technical community articles by Shen Xu. Community publication does not
 - **AWS Builder Center:** [How AI Agents Evaluate Information Beyond Retrieval and RAG](https://builder.aws.com/content/3KU5U9dnB1123XlsH04tyxPiqnp/how-ai-agents-evaluate-information-beyond-retrieval-and-rag) — applies the six-stage ASO framework to agent evaluation beyond retrieval and RAG.
 - **Databricks Community:** [Beyond Chat History: Designing Portable Memory and Decision Boundaries for Enterprise AI Agents](https://community.databricks.com/t5/community-articles/beyond-chat-history-designing-portable-memory-and-decision/td-p/172381) — memory, portability and decision boundaries.
 - **DEV Community:** [Portable AI Agent Memory: What Should Move When Users Switch Agents?](https://dev.to/shen_xu/portable-ai-agent-memory-what-should-move-when-users-switch-agents-900) — implementation and design considerations.
+
+### Chinese-language community articles · November–December 2026
+
+- 2026-12-17 · Alibaba Cloud · [从2026年关键行业节点看2027年A2A商务：基础设施演进、商业竞争与决策权迁移](https://developer.aliyun.com/article/1800762)
+- 2026-11-27 · Alibaba Cloud · [AI与社区，真的会成为未来的两个中心吗？](https://developer.aliyun.com/article/1790851)
+- 2026-11-27 · Tencent Cloud · [AI 专业中间层正在形成：一个尚未被充分认识的商业市场](https://cloud.tencent.com/developer/article/2796164)
+
+[Publication index with English summaries](https://github.com/ShenXuAkaEkstasis/a2a-market-architecture/blob/main/publications.md#chinese-language-articles)
